@@ -1,0 +1,73 @@
+Job Application Tracker - Reham Elshrkawy
+
+=== COLUMNS ===
+
+A: Application ID (auto: APP-001, APP-002, ...)
+B: Date Applied
+C: Company Name
+D: Job Title
+E: Location
+F: Application Source (Company Portal, LinkedIn, Indeed, Email, Referral)
+G: Job Posting URL
+H: Salary Range (if listed)
+I: Role Category (Sales Ops, Operations, Business Ops, Order Mgmt, Customer Ops, Other)
+J: Match Score (0-100, from Matcher phase)
+K: SAP Required? (Yes/No/Preferred)
+L: Key Match Factors (comma-separated: B2B, O2C, SLA, Multinational, Process Ownership)
+M: Resume Version Used (Ops-Template, Saudi-Explore, Custom)
+N: Cover Letter Sent? (Y/N)
+O: Contact Person (if known)
+P: Application Status (Applied, Under Review, Interview Scheduled, Rejected, Offer, Withdrawn)
+Q: Interview Date 1
+R: Interview Date 2
+S: Interview Date 3
+T: Follow-Up Date
+U: Next Action
+V: Notes
+W: Outcome (for tracking win/loss analysis)
+
+=== TRACKING INSIGHTS TO MONITOR ===
+
+1. SAP vs Non-SAP Role Performance
+   - Filter: SAP Required = Yes → Interview Rate %
+   - Filter: SAP Required = No/Preferred → Interview Rate %
+   - Insight: Does SAP emphasis increase interview conversion?
+
+2. Industry Performance
+   - Group by: Industry (Fintech, FMCG, Consulting, Tech, Logistics, etc.)
+   - Track: Application count → Interview count → Offer count
+   - Insight: Which industries respond best to this profile?
+
+3. Geography Success Rate
+   - Group by: Location (Malaysia, UAE/GCC, Europe, Remote)
+   - Track: Interview rate by region
+   - Insight: Where should we focus efforts?
+
+4. Application Source Effectiveness
+   - Group by: Application Source
+   - Track: Response rate and time-to-response
+   - Insight: Should we prioritize company portals over job boards?
+
+5. Role Category Performance
+   - Group by: Role Category
+   - Track: Which role titles generate most interviews
+   - Insight: Should we adjust targeting? (e.g., "Sales Ops Manager" vs "Operations Manager")
+
+=== WEEKLY REVIEW QUESTIONS ===
+
+1. How many applications sent this week? Target: [X]
+2. How many responses/interviews received? Target conversion: [X]%
+3. Which applications are pending follow-up?
+4. What patterns emerging from rejections? (role mismatch, overqualified, etc.)
+5. Should we adjust match score thresholds or targeting?
+
+=== STATUS PIPELINE ===
+
+Applied → Under Review → [Phone Screen] → [Hiring Manager Interview] → [Final Round] → Offer/Rejected
+
+=== COLOR CODING SUGGESTIONS ===
+
+🟩 Green: Interview scheduled / Active process
+🟨 Yellow: Under review / Pending response
+🟥 Red: Rejected / No response after 2 weeks
+🟦 Blue: Offer received
